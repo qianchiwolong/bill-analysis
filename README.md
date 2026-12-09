@@ -31,7 +31,7 @@
 ## 使用
 
 ```bash
-git clone https://github.com/deb-sig/bill-parser
+git clone https://gitee.com/qianchiwolong/bill-analyze.git
 cd bill-parser
 pnpm install
 pnpm dev
