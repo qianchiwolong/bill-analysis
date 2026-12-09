@@ -1,28 +1,38 @@
 .app-intro {
-  padding: 48px 0;
+  padding: 56px 16px 36px;
   width: 100%;
   text-align: center;
-  background: linear-gradient(#F7FAFC, #EDF2F7);;
+  background:
+    linear-gradient(180deg, rgba(0, 229, 255, 0.08), transparent 70%);
+}
+
+.app-intro h1.ant-typography {
+  margin-bottom: 8px;
+  color: #F3FEFF !important;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 18px rgba(0, 229, 255, 0.35);
 }
 
 .app-intro-desc {
   margin-top: 4px !important;
-  color: #4B5563 !important;
+  color: #8FB4C9 !important;
   font-weight: normal !important;
 }
 
 .app-intro-points {
-  margin-top: 32px;
+  margin-top: 28px;
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 28px;
 }
 
 .app-intro-points-item {
-  margin: 0 32px;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 24px;
+  color: #D7F6FF;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -30,6 +40,6 @@
 
 .app-intro-points-item .anticon {
   margin-right: 8px;
-  font-size: 24px;
-  color: #2563EB;
+  font-size: 20px;
+  color: #00E5FF;
 }

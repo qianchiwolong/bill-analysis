@@ -1,49 +1,113 @@
 .app-convertor {
   margin: 0 auto;
   max-width: 1200px;
-  overflow: hidden;
-  background-color: #fff;
+  padding: 8px 24px 32px;
+  overflow: visible;
+  background: rgba(8, 14, 28, 0.78);
+  border: 1px solid rgba(0, 229, 255, 0.22);
+  box-shadow: 0 0 40px rgba(0, 229, 255, 0.05);
 }
 
-.app-convertor-selector {
-  margin: 32px 0;
+.app-convertor-step + .app-convertor-step {
+  margin-top: 32px;
 }
 
-.app-convertor-files {
+.app-convertor-step-title {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #E8FBFF;
+}
+
+.app-convertor-step:first-child .app-convertor-step-title {
+  margin-top: 24px;
+}
+
+.app-bank-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+  gap: 12px;
+}
+
+.app-bank-card {
+  appearance: none;
   margin: 0;
+  min-height: 118px;
+  padding: 14px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  color: #D7F6FF;
+  background: rgba(6, 14, 28, 0.9);
+  border: 1px solid rgba(0, 229, 255, 0.22);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.app-bank-card:hover {
+  border-color: var(--bank-accent, #00E5FF);
+}
+
+.app-bank-card.is-selected {
+  border-color: var(--bank-accent, #00E5FF);
+  background: rgba(0, 229, 255, 0.06);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--bank-accent, #00E5FF) 45%, transparent);
+}
+
+.app-bank-card-name {
+  font-size: 13px;
+  line-height: 18px;
+  text-align: center;
 }
 
 .app-convertor-upload {
   display: block;
-  height: 300px;
+  height: 240px;
 }
 
 .app-convertor-upload-icon {
-  margin: 16px;
-  color: #9CA3AF;
-  font-size: 64px;
+  margin: 12px;
+  color: #00E5FF;
+  font-size: 56px;
+  filter: drop-shadow(0 0 10px rgba(0, 229, 255, 0.45));
 }
 
-.ant-upload-text {
-  color: #4B5563;
+.app-convertor .ant-upload-text {
+  color: #E8FBFF;
 }
 
-.ant-upload-hint {
-  color: #6B7280;
+.app-convertor .ant-upload-hint {
+  color: #8FB4C9;
 }
 
-.app-convertor-download {
-  margin-top: 32px;
-  height: 88px;
-  border-radius: 8px;
-  padding: 24px;
-  background-color: #F9FAFB;
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
+.app-convertor-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
-.app-convertor-download-status .anticon {
-  margin-right: 8px;
+.app-convertor-action {
+  height: 64px;
+  font-size: 16px;
+}
+
+.app-convertor-result-hint {
+  margin: 16px 0 0;
+  color: #8FB4C9;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+@media (max-width: 720px) {
+  .app-convertor {
+    padding: 4px 12px 24px;
+  }
+
+  .app-convertor-actions {
+    grid-template-columns: 1fr;
+  }
 }

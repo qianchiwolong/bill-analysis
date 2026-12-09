@@ -1,0 +1,20 @@
+.app-bank-mark {
+  display: block;
+  filter: drop-shadow(0 0 6px currentColor);
+}
+
+.app-bank-mark-abc {
+  color: #1DFF9F;
+}
+
+.app-bank-mark-boc {
+  color: #FF3355;
+}
+
+.app-bank-mark-bocom {
+  color: #4DA3FF;
+}
+
+.app-bank-mark-cmb {
+  color: #FF4D6A;
+}

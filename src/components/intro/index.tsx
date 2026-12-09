@@ -7,7 +7,7 @@ const Intro: React.FC = () => {
   return (
     <div className="app-intro">
       <Typography.Title level={1}>账单文件格式转换工具</Typography.Title>
-      <Typography.Title level={3} className="app-intro-desc">将账单文件轻松转换为 CSV 格式</Typography.Title>
+      <Typography.Title level={3} className="app-intro-desc">选择账单类型并上传，再导出 CSV 或分析收支</Typography.Title>
       <div className="app-intro-points">
         <div className="app-intro-points-item">
           <ThunderboltOutlined /> 极速转换
