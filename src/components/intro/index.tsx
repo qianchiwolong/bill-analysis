@@ -6,7 +6,7 @@ import './index.css';
 const Intro: React.FC = () => {
   return (
     <div className="app-intro">
-      <Typography.Title level={1}>账单文件格式转换工具</Typography.Title>
+      <Typography.Title level={1}>bill-analysis</Typography.Title>
       <Typography.Title level={3} className="app-intro-desc">选择账单类型并上传，再导出 CSV 或分析收支</Typography.Title>
       <div className="app-intro-points">
         <div className="app-intro-points-item">

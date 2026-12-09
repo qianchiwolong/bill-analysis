@@ -1,6 +1,6 @@
 import { theme, type ThemeConfig } from 'antd';
 
-export const cyberTheme: ThemeConfig = {
+export const billAnalysisTheme: ThemeConfig = {
   algorithm: theme.darkAlgorithm,
   token: {
     colorPrimary: '#00E5FF',
