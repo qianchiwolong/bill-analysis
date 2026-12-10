@@ -10,8 +10,8 @@ export const Header: React.FC = () => {
         <span className="app-header-logo-text">bill-analysis</span>
       </div>
       <div className="app-header-links">
-        <Button type="text" href="https://gitee.com/qianchiwolong/bill-analyze/issues" target="_blank">问题反馈</Button>
-        <Button type="text" href="https://gitee.com/qianchiwolong/bill-analyze" target="_blank">源码</Button>
+        <Button type="text" href="https://github.com/qianchiwolong/bill-analysis/issues" target="_blank">问题反馈</Button>
+        <Button type="text" href="https://github.com/qianchiwolong/bill-analysis" target="_blank">源码</Button>
       </div>
     </Layout.Header>
   )
